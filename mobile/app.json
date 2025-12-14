@@ -1,0 +1,55 @@
+{
+    "expo": {
+        "name": "Pocket Agronomist",
+        "slug": "pocket-agronomist",
+        "version": "1.0.0",
+        "orientation": "portrait",
+        "icon": "./assets/icon.png",
+        "userInterfaceStyle": "automatic",
+        "splash": {
+            "image": "./assets/splash.png",
+            "resizeMode": "contain",
+            "backgroundColor": "#2E7D32"
+        },
+        "assetBundlePatterns": [
+            "**/*"
+        ],
+        "ios": {
+            "supportsTablet": true,
+            "bundleIdentifier": "com.genxinnovators.pocketagronomist",
+            "infoPlist": {
+                "NSCameraUsageDescription": "We need camera access to scan plant leaves for disease detection",
+                "NSLocationWhenInUseUsageDescription": "We need location to track disease outbreaks in your area"
+            }
+        },
+        "android": {
+            "adaptiveIcon": {
+                "foregroundImage": "./assets/adaptive-icon.png",
+                "backgroundColor": "#2E7D32"
+            },
+            "package": "com.genxinnovators.pocketagronomist",
+            "permissions": [
+                "android.permission.CAMERA",
+                "android.permission.ACCESS_FINE_LOCATION",
+                "android.permission.ACCESS_COARSE_LOCATION"
+            ]
+        },
+        "web": {
+            "favicon": "./assets/favicon.png"
+        },
+        "plugins": [
+            [
+                "expo-camera",
+                {
+                    "cameraPermission": "Allow Pocket Agronomist to access your camera for leaf scanning"
+                }
+            ],
+            [
+                "expo-location",
+                {
+                    "locationWhenInUsePermission": "Allow Pocket Agronomist to track disease locations"
+                }
+            ]
+        ]
+    }
+}

@@ -1,0 +1,132 @@
+{
+  "classes": [
+    {
+      "id": 0,
+      "name": "Tomato_Early_Blight",
+      "crop": "Tomato",
+      "severity_levels": ["Low", "Medium", "Critical"],
+      "translations": {
+        "en": {
+          "disease_name": "Early Blight",
+          "description": "Fungal disease causing dark spots with concentric rings on leaves",
+          "remedies": {
+            "Low": "Remove affected leaves. Apply neem oil spray weekly.",
+            "Medium": "Apply copper-based fungicide. Ensure proper spacing between plants.",
+            "Critical": "Remove severely infected plants. Apply systemic fungicide immediately."
+          }
+        },
+        "hi": {
+          "disease_name": "अगेती झुलसा",
+          "description": "पत्तियों पर गहरे धब्बे और केंद्रित छल्लों का कारण बनने वाला कवक रोग",
+          "remedies": {
+            "Low": "प्रभावित पत्तियां हटाएं। साप्ताहिक नीम तेल का छिड़काव करें।",
+            "Medium": "तांबे पर आधारित कवकनाशी लगाएं। पौधों के बीच उचित दूरी सुनिश्चित करें।",
+            "Critical": "गंभीर रूप से संक्रमित पौधों को हटा दें। तुरंत प्रणालीगत कवकनाशी लगाएं।"
+          }
+        }
+      }
+    },
+    {
+      "id": 1,
+      "name": "Tomato_Late_Blight",
+      "crop": "Tomato",
+      "severity_levels": ["Low", "Medium", "Critical"],
+      "translations": {
+        "en": {
+          "disease_name": "Late Blight",
+          "description": "Destructive disease causing water-soaked lesions and white mold",
+          "remedies": {
+            "Low": "Improve air circulation. Remove lower leaves touching soil.",
+            "Medium": "Apply chlorothalonil or mancozeb fungicide every 7-10 days.",
+            "Critical": "Destroy infected plants. Do not compost. Treat surrounding plants preventively."
+          }
+        },
+        "hi": {
+          "disease_name": "पछेती झुलसा",
+          "description": "पानी से भीगे घाव और सफेद फफूंद का कारण बनने वाला विनाशकारी रोग",
+          "remedies": {
+            "Low": "हवा का संचार बेहतर करें। मिट्टी को छूने वाली निचली पत्तियां हटाएं।",
+            "Medium": "हर 7-10 दिनों में क्लोरोथालोनिल या मैनकोज़ेब कवकनाशी लगाएं।",
+            "Critical": "संक्रमित पौधों को नष्ट करें। खाद न बनाएं। आसपास के पौधों का निवारक उपचार करें।"
+          }
+        }
+      }
+    },
+    {
+      "id": 2,
+      "name": "Tomato_Leaf_Mold",
+      "crop": "Tomato",
+      "severity_levels": ["Low", "Medium", "Critical"],
+      "translations": {
+        "en": {
+          "disease_name": "Leaf Mold",
+          "description": "Fungal infection causing yellow spots and olive-green mold on leaf undersides",
+          "remedies": {
+            "Low": "Increase ventilation. Avoid overhead watering.",
+            "Medium": "Apply sulfur-based fungicide. Prune for better air flow.",
+            "Critical": "Remove all affected foliage. Apply systemic fungicide."
+          }
+        },
+        "hi": {
+          "disease_name": "पत्ता फफूंद",
+          "description": "पत्तियों के नीचे पीले धब्बे और जैतून-हरी फफूंद का कारण बनने वाला कवक संक्रमण",
+          "remedies": {
+            "Low": "वेंटिलेशन बढ़ाएं। ऊपर से पानी देने से बचें।",
+            "Medium": "सल्फर आधारित कवकनाशी लगाएं। बेहतर वायु प्रवाह के लिए छंटाई करें।",
+            "Critical": "सभी प्रभावित पत्तियां हटाएं। प्रणालीगत कवकनाशी लगाएं।"
+          }
+        }
+      }
+    },
+    {
+      "id": 3,
+      "name": "Tomato_Septoria_Leaf_Spot",
+      "crop": "Tomato",
+      "severity_levels": ["Low", "Medium", "Critical"],
+      "translations": {
+        "en": {
+          "disease_name": "Septoria Leaf Spot",
+          "description": "Fungal disease causing small circular spots with dark borders",
+          "remedies": {
+            "Low": "Remove infected leaves. Mulch around plants.",
+            "Medium": "Apply copper fungicide. Practice crop rotation.",
+            "Critical": "Apply systemic fungicide. Remove severely affected plants."
+          }
+        },
+        "hi": {
+          "disease_name": "सेप्टोरिया पत्ता धब्बा",
+          "description": "गहरी सीमाओं वाले छोटे गोलाकार धब्बों का कारण बनने वाला कवक रोग",
+          "remedies": {
+            "Low": "संक्रमित पत्तियां हटाएं। पौधों के आसपास मल्च करें।",
+            "Medium": "तांबा कवकनाशी लगाएं। फसल चक्र का अभ्यास करें।",
+            "Critical": "प्रणालीगत कवकनाशी लगाएं। गंभीर रूप से प्रभावित पौधों को हटाएं।"
+          }
+        }
+      }
+    },
+    {
+      "id": 4,
+      "name": "Tomato_Healthy",
+      "crop": "Tomato",
+      "severity_levels": ["None"],
+      "translations": {
+        "en": {
+          "disease_name": "Healthy",
+          "description": "No disease detected. Plant appears healthy.",
+          "remedies": {
+            "None": "Continue regular care. Monitor for any changes."
+          }
+        },
+        "hi": {
+          "disease_name": "स्वस्थ",
+          "description": "कोई रोग नहीं पाया गया। पौधा स्वस्थ दिखाई देता है।",
+          "remedies": {
+            "None": "नियमित देखभाल जारी रखें। किसी भी बदलाव की निगरानी करें।"
+          }
+        }
+      }
+    }
+  ],
+  "supported_languages": ["en", "hi"],
+  "default_language": "en"
+}
